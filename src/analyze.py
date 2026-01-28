@@ -6,7 +6,7 @@ def load_example():
 
 
 def total_by_product(df):
-    return df.groupby("product", as_index=False).sales.sum()
+    return df.groupby("product", as_index=False)["sales"].sum()
 
 
 if __name__ == "__main__":
